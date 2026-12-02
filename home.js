@@ -15,6 +15,25 @@
   if (cap) cap.setAttribute('data-open', 'false');
   collapsible(cap, document.querySelector('.capability-btn'), document.getElementById('matrix-body'));
 
+  // ---- Case study eras (Recent AI advisory first) ----
+  var eraTabs = Array.prototype.slice.call(document.querySelectorAll('[data-era]'));
+  function showEra(btn, focus) {
+    eraTabs.forEach(function (t) {
+      var on = t === btn;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      var pane = document.getElementById(t.getAttribute('aria-controls'));
+      if (pane) pane.hidden = !on;
+    });
+    if (focus) btn.focus();
+  }
+  eraTabs.forEach(function (t, k) {
+    t.addEventListener('click', function () { showEra(t); });
+    t.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); showEra(eraTabs[(k + (e.key === 'ArrowRight' ? 1 : eraTabs.length - 1)) % eraTabs.length], true); }
+    });
+  });
+
   // ---- Dialog helpers ----
   function wire(dialog) {
     dialog.addEventListener('click', function (e) {
@@ -78,4 +97,12 @@
       if (e.key === 'ArrowLeft') { e.preventDefault(); show(current - 1); }
     });
   }
+})();
+
+/* "More AI work" link opens the Capability Matrix before scrolling to it */
+(function () {
+  var link = document.querySelector('.era-more a[href="#capabilities"]');
+  var btn = document.querySelector('.capability-btn');
+  if (!link || !btn) return;
+  link.addEventListener('click', function () { if (btn.getAttribute('aria-expanded') !== 'true') btn.click(); });
 })();
