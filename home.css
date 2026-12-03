@@ -446,3 +446,15 @@ html[data-theme="dark"] .eras button[aria-selected="true"] { background: #E9ECF2
 html[data-theme="dark"] .ai-num { color: #A9B1BD; }
 html[data-theme="dark"] .outcomes li { background: #2A3240; color: #D5DAE2; }
 .era-more { margin-top: 30px; padding-top: 18px; border-top: 1px solid #888; font: 400 12px/22px var(--sans); color: var(--ink-meta); }
+
+/* Hero proof strip + CTA (outcome-first rewrite) */
+.proof-strip { display: flex; flex-wrap: wrap; gap: 14px 36px; margin: 22px 0 0; padding: 0; list-style: none; }
+.proof-strip li { display: flex; flex-direction: column; }
+.proof-strip strong { font: 500 26px/1.1 var(--serif); color: var(--ink-teal); }
+.proof-strip span { margin-top: 2px; font: 400 10px/normal var(--mono); text-transform: uppercase; color: var(--ink-meta); }
+.hero-cta { margin-top: 22px; height: 40px; padding: 0 22px; font-size: 15px; }
+.hero-rule { margin-top: 26px; }
+#approach { margin-top: 12px; }
+.hero-title { text-wrap: balance; }
+.nw { white-space: nowrap; }
+@media (min-width: 981px) { .hero-title { margin-right: -110px; } }  /* room for "Build the right AI product first," on one line in IBM Plex Serif */

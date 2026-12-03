@@ -44,7 +44,11 @@
   --footer-bg: #26453A;
   --mark-orange: #D64F13;
   --row-hover: #F4EACB;
-  --modal-bg: #FFFFFF;          /* light dusty yellow (matrix rows) */
+  --modal-bg: #FFFFFF;
+  --aqua: #85CED1;               /* Pantone 2027 Aqua Splash — marks recent AI work */
+  --aqua-deep: #3E9DA2;
+  --aqua-ink: #0F3E44;
+  --aqua-wash: rgba(133, 206, 209, 0.18);          /* light dusty yellow (matrix rows) */
 
   --header-h: 60px;
   --container: 1163px;
@@ -76,6 +80,8 @@ html[data-theme="dark"] {
   --footer-bg: #1D352C;
   --row-hover: rgba(214, 186, 112, 0.16);
   --modal-bg: #1B2230;
+  --aqua-ink: #BFEBEC;
+  --aqua-wash: rgba(133, 206, 209, 0.12);
 }
 html[data-theme="dark"] .theme-toggle img { filter: invert(1); }
 
@@ -215,8 +221,9 @@ main { padding-top: var(--header-h); }
 .footer-watermark {
   max-width: var(--container); margin: 30px auto 0; padding: 0 47px 0 25px;
   pointer-events: none; user-select: none;
-  font: 400 clamp(30px, 5.2vw, 66px)/1.05 var(--serif); color: #fff; opacity: .1;
+  font: 400 clamp(24px, 3.6vw, 46px)/1.1 var(--serif); color: #fff; opacity: .1; text-wrap: balance;
 }
+.concept-badge { display: inline-block; margin-left: 8px; padding: 1px 6px; vertical-align: 1px; background: var(--ink-violet); color: #fff; font: 700 9px/1.5 var(--mono); text-transform: uppercase; letter-spacing: 0; }
 .footer-copy { font: 400 12px/22px var(--sans); color: #fff; opacity: .45; white-space: nowrap; }
 
 /* --------------------------------------------------------------------------
