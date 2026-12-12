@@ -15,6 +15,17 @@
   if (cap) cap.setAttribute('data-open', 'false');
   collapsible(cap, document.querySelector('.capability-btn'), document.getElementById('matrix-body'));
 
+  // Leadership, Writing, Approach: collapsed by default; nav links open their section
+  ['leadership', 'writing', 'approach'].forEach(function (id) {
+    var sec = document.getElementById(id);
+    if (!sec) return;
+    var btn = sec.querySelector('.sec-toggle'), body = document.getElementById(id + '-body');
+    collapsible(sec, btn, body);
+    function openSec() { if (btn && btn.getAttribute('aria-expanded') !== 'true') btn.click(); }
+    document.querySelectorAll('a[href="#' + id + '"]').forEach(function (a) { a.addEventListener('click', openSec); });
+    if (location.hash === '#' + id) openSec();
+  });
+
   // ---- Case study eras (Recent AI advisory first) ----
   var eraTabs = Array.prototype.slice.call(document.querySelectorAll('[data-era]'));
   function showEra(btn, focus) {
