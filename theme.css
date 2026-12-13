@@ -4,7 +4,7 @@
    Type tokens T01–T34 follow the spec IDs. Anything marked PROPOSED is an
    extension the single desktop frame does not define (responsive, hover, dark).
    ========================================================================== */
-@import url("https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;600;700;800&family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;600;700;800&family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700;800&display=swap");
 
 :root {
   /* Families */

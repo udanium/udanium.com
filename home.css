@@ -480,3 +480,4 @@ html[data-theme="dark"] .outcomes li { background: #2A3240; color: #D5DAE2; }
 /* Hero proof strip: six results in a tidy 3 × 2 grid */
 .proof-strip { display: grid; grid-template-columns: repeat(3, max-content); gap: 16px 40px; }
 @media (max-width: 600px) { .proof-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 16px; } .proof-strip strong { font-size: 24px; } }
+

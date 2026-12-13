@@ -1,0 +1,146 @@
+/* Coaching page — same tokens as the homepage and About page. */
+.coach-lead { font: 400 24px/1.4 var(--sans); color: var(--ink-primary); }
+.coach-body { margin-top: 18px; font: 400 14px/27px var(--sans); color: var(--ink-meta); }
+.coach-hero-cta { display: flex; align-items: center; flex-wrap: wrap; gap: 16px 32px; margin-top: 28px; }
+.coach-who { display: flex; align-items: center; gap: 20px 40px; flex-wrap: wrap; margin-top: 72px; padding-top: 28px; border-top: 1px solid var(--rule); }
+.chips { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.chips li { display: flex; align-items: center; height: 40px; padding: 0 16px; background: var(--card-bg); border: 1px solid var(--rule); font: 400 12px/normal var(--sans); color: var(--ink-primary); }
+.coach-block { margin-top: 88px; padding: 0 38px 0 16px; }
+.coach-block-head { padding-top: 36px; border-top: 1px solid var(--rule); }
+.coach-block-head .t-h-hero { margin-top: 14px; }
+.coach-focus, .coach-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 40px; margin: 36px 0 0; padding: 0; list-style: none; }
+.coach-focus li, .coach-steps li { border-top: 3px solid var(--ink-teal); padding-top: 16px; }
+.coach-focus-k { font: 700 10px/normal var(--mono); color: var(--ink-meta); }
+.coach-focus-h { margin: 10px 0 8px; font: 700 22px/1.2 var(--serif); color: var(--ink-violet); }
+.coach-plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 36px; }
+.coach-plan { position: relative; display: flex; flex-direction: column; padding: 24px 26px 26px; background: var(--card-bg); box-shadow: var(--card-shadow); }
+.coach-plan.is-best { outline: 2px solid var(--ink-orange); outline-offset: -2px; }
+.coach-badge { position: absolute; top: 0; right: 0; padding: 6px 10px; background: var(--ink-orange); color: #fff; font: 600 10px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+.coach-plan-h { font: 400 11px/normal var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-meta); }
+.coach-price { margin-top: 14px; font: 500 48px/1 var(--serif); color: var(--ink-teal); }
+.coach-unit { margin-top: 8px; font: 400 11px/normal var(--mono); text-transform: uppercase; color: var(--ink-primary); }
+.coach-desc { margin-top: 18px; }
+.coach-note { margin-top: 20px; color: var(--ink-meta); }
+.coach-btn { height: 40px; padding: 0 22px; font-size: 15px; flex: none; }
+.coach-close { display: flex; align-items: center; flex-wrap: wrap; gap: 20px 32px; margin-top: 56px; padding: 32px 0 8px; border-top: 1px solid var(--rule); }
+.coach-close-h { font: 400 clamp(26px, 3vw, 36px)/1.15 var(--serif); color: var(--ink-primary); }
+@media (max-width: 1211px) { .coach-intro, .coach-block { padding-left: 24px; padding-right: 24px; } }
+@media (max-width: 880px) {
+  .coach-focus, .coach-steps, .coach-plans { grid-template-columns: minmax(0, 1fr); }
+  .coach-block { margin-top: 64px; }
+}
+@media (max-width: 420px) { .coach-intro, .coach-block { padding-left: 16px; padding-right: 16px; } }
+
+/* ---- Promo-series tie-in: plaid band (as in the LinkedIn coaching posts) ---- */
+.coach-band {
+  margin-top: 0; padding: 44px 0 40px; color: #F3EFE8;
+  background-color: #241B2E;
+  background-image:
+    repeating-linear-gradient(90deg, rgba(255,255,255,.05) 0 14px, transparent 14px 64px, rgba(255,255,255,.035) 64px 70px, transparent 70px 120px),
+    repeating-linear-gradient(0deg, rgba(255,255,255,.05) 0 14px, transparent 14px 64px, rgba(255,255,255,.035) 64px 70px, transparent 70px 120px),
+    repeating-linear-gradient(45deg, rgba(255,255,255,.025) 0 2px, transparent 2px 6px);
+}
+.coach-band-inner { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 32px 56px; align-items: center; }
+.coach-band-title { background: rgba(255,255,255,.07); padding: 26px 28px 28px; }
+.coach-band-eyebrow { font: 600 10px/normal var(--mono); letter-spacing: .06em; text-transform: uppercase; color: #E8B64C; }
+.coach-title { margin-top: 12px; font: 400 clamp(36px, 4.6vw, 58px)/1.08 var(--sans); letter-spacing: -.01em; color: #F6F2EC; text-wrap: balance; }
+.coach-title em { font-style: normal; color: #E8B64C; }
+.coach-band-name { font: 500 19px/1.35 var(--serif); color: #F6F2EC; }
+.coach-band-cos { margin-top: 10px; font: 400 13px/1.7 var(--sans); color: rgba(246,242,236,.62); }
+
+.coach-intro { padding: 56px 38px 0 16px; }
+.coach-hook { font: 600 clamp(28px, 3.4vw, 42px)/1.15 var(--serif); color: var(--ink-primary); text-wrap: balance; max-width: 980px; }
+.coach-hook em { font-style: italic; font-weight: 500; color: var(--ink-orange); }
+.coach-intro-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px 72px; margin-top: 36px; }
+
+/* ---- Three steps: tinted panels echoing each promo ---- */
+.coach-step {
+  --panel: #EAE7EE; --ink-step: #3E2556; --accent: #7A4AA0;
+  --word: clamp(40px, 4.6vw, 66px);
+  display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 24px 40px; align-items: center;
+  margin-top: 32px; padding: 40px 40px 0; background: var(--panel); color: #1B1B1F;
+}
+.step-influence { --panel: #E6ECEE; --ink-step: #B4521F; --accent: #2E6B2A; }
+.step-meaning   { --panel: #F8E8E2; --ink-step: #2E3F62; --accent: #D9381E; }
+.coach-step-k { font: 400 13px/1.5 var(--mono); color: #57505C; }
+.coach-word { margin-top: 14px; font: 800 var(--word)/.92 var(--sans); letter-spacing: -.02em; text-transform: uppercase; color: #0E0E10; }
+.coach-word span { display: block; }
+.coach-word span + span { padding-left: .9em; }
+.coach-step-sub { margin-top: 14px; padding-left: calc(var(--word) * .9); font: 400 13px/1.5 var(--mono); color: #57505C; }
+.coach-step-body { margin-top: 22px; max-width: 470px; font: 400 15px/1.65 var(--sans); color: #2A2A30; }
+.coach-step-art { width: 100%; height: auto; display: block; }
+.coach-step-close {
+  grid-column: 1 / -1; margin: 8px -40px 0; padding: 22px 40px;
+  background: color-mix(in srgb, var(--panel) 70%, var(--ink-step) 12%);
+  font: 700 clamp(22px, 2.4vw, 30px)/1.2 var(--serif); letter-spacing: -.01em; color: var(--ink-step); text-align: center;
+}
+.coach-close-h em { font-style: italic; color: var(--ink-teal); }
+
+@media (max-width: 880px) {
+  .coach-step { --word: clamp(40px, 11vw, 66px); }
+  .coach-band-inner, .coach-intro-grid, .coach-step { grid-template-columns: minmax(0, 1fr); }
+  .coach-step { padding: 28px 20px 0; }
+  .coach-step-close { margin: 0 -20px; padding: 18px 20px; }
+  .coach-step-sub { padding-left: 0; }
+}
+
+
+/* ---- Plaid band rotates plum → slate → maroon on each new visit (set in <head>) ---- */
+html[data-band="slate"]  .coach-band { background-color: #101D21; }
+html[data-band="maroon"] .coach-band { background-color: #3A1610; }
+html[data-band="plum"]   .coach-band { background-color: #2E213A; }
+html[data-band="slate"]  .coach-title em { color: #5FB892; }
+html[data-band="maroon"] .coach-title em { color: #D9A045; }
+html[data-band="plum"]   .coach-title em { color: #C58BD0; }
+
+/* ---- Three shifts carousel ---- */
+.coach-carousel { position: relative; margin-top: 28px; }
+.coach-controls { display: flex; align-items: center; justify-content: flex-end; gap: 10px; margin-bottom: 14px; }
+.coach-count { margin-right: 8px; font: 400 12px/1 var(--mono); color: var(--ink-meta); }
+.coach-arrow { display: grid; place-items: center; width: 42px; height: 42px; border: 1px solid var(--rule); border-radius: 50%; background: var(--card-bg); color: var(--ink-primary); cursor: pointer; transition: background .2s, border-color .2s, opacity .2s; }
+.coach-arrow svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.coach-arrow:hover:not(:disabled) { border-color: var(--ink-orange); color: var(--ink-orange); }
+.coach-arrow:focus-visible, .coach-dot:focus-visible, .coach-track:focus-visible { outline: 2px solid var(--ink-orange); outline-offset: 3px; }
+.coach-arrow:disabled { opacity: .35; cursor: default; }
+.coach-track { display: flex; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; overscroll-behavior-x: contain; scrollbar-width: none; }
+.coach-track::-webkit-scrollbar { display: none; }
+.coach-track > .coach-step { flex: 0 0 100%; margin-top: 0; scroll-snap-align: start; grid-template-rows: 1fr auto; }
+.coach-dots { display: flex; justify-content: center; gap: 10px; margin-top: 18px; }
+.coach-dot { width: 10px; height: 10px; padding: 0; border: 0; border-radius: 50%; background: var(--rule); cursor: pointer; transition: width .25s, background .25s; }
+.coach-dot[aria-selected="true"] { width: 28px; border-radius: 5px; background: var(--ink-orange); }
+@media (prefers-reduced-motion: reduce) { .coach-track { scroll-behavior: auto; } }
+
+/* ---- Package cards: hover in Pantone 2027 Aqua Splash (14-4812, #85CED1) ---- */
+.coach-plan { --aqua: #85CED1; border-top: 4px solid transparent; transition: transform .25s var(--ease, ease), box-shadow .25s, background-color .25s, border-color .25s; }
+.coach-plan:hover, .coach-plan:focus-within {
+  transform: translateY(-6px); border-top-color: var(--aqua);
+  background-color: color-mix(in srgb, var(--aqua) 16%, var(--card-bg));
+  box-shadow: var(--card-shadow-lift);
+}
+.coach-plan.is-best:hover, .coach-plan.is-best:focus-within { outline-color: var(--aqua); }
+.coach-desc { flex: 1; }
+.coach-book {
+  align-self: flex-start; margin-top: 22px; display: inline-flex; align-items: center; height: 40px; padding: 0 20px;
+  border: 1.5px solid var(--ink-primary); color: var(--ink-primary); text-decoration: none;
+  font: 600 14px/1 var(--sans); transition: background-color .2s, border-color .2s, color .2s;
+}
+.coach-plan:hover .coach-book, .coach-book:focus-visible { background: var(--aqua); border-color: var(--aqua); color: #0E2A2C; }
+.coach-book:focus-visible { outline: 2px solid var(--ink-orange); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .coach-plan:hover, .coach-plan:focus-within { transform: none; } }
+
+/* ---- Set expectations: "Book now" opens the free intro call, not a paid session ---- */
+.coach-book { position: relative; }
+.coach-book::after {
+  content: attr(data-tip); position: absolute; left: 0; bottom: calc(100% + 10px);
+  padding: 8px 12px; white-space: nowrap; background: #0E2A2C; color: #fff;
+  font: 500 12px/1.2 var(--sans); box-shadow: 0 4px 12px rgba(0,0,0,.18);
+  opacity: 0; transform: translateY(4px); pointer-events: none; transition: opacity .2s, transform .2s;
+}
+.coach-book::before {
+  content: ""; position: absolute; left: 18px; bottom: calc(100% + 4px);
+  border: 6px solid transparent; border-top-color: #0E2A2C; border-bottom: 0;
+  opacity: 0; transform: translateY(4px); transition: opacity .2s, transform .2s;
+}
+.coach-plan:hover .coach-book::after, .coach-plan:hover .coach-book::before,
+.coach-book:focus-visible::after, .coach-book:focus-visible::before { opacity: 1; transform: none; }
+.coach-book-note { margin-top: 10px; font: 400 12px/1.5 var(--sans); color: var(--ink-meta); }
