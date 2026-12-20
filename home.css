@@ -202,27 +202,27 @@ html[data-theme="dark"] .eras button.ent[aria-selected="true"] { background: #E9
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 359fr));
   gap: 24px;
-  width: calc(100% + 25px);
+  width: 100%;
   margin-top: 51px;
 }
 .service {
   position: relative; display: flex; flex-direction: column;
-  padding: 21px 26px 11px 21px;
+  padding: 22px 24px 16px;
   background: var(--card-bg); box-shadow: var(--card-shadow);
   color: inherit; text-decoration: none;
 }
 .service-eyebrow { font: 400 10px/normal var(--mono); text-transform: uppercase; color: var(--ink-meta); } /* T17 + T18 */
 .service-eyebrow b { font-weight: 700; }
-.service-arrow { position: absolute; top: 25px; right: 26px; width: 23px; height: 23px; }
+.service-arrow { position: absolute; top: 20px; right: 24px; width: 23px; height: 23px; }
 .service-arrow path { stroke: var(--ink-orange); stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
 .service-h { margin-top: 34px; font: 700 24px/normal var(--serif); color: var(--ink-violet); } /* T11 */
 .service-desc { margin-top: 18px; min-height: 66px; max-width: 303px; }
 .service-img {
-  display: block; margin: 19px 0 0 -6px; width: calc(100% + 20px);
+  display: block; margin: 19px 0 0; width: 100%;
   aspect-ratio: 332 / 209; border: 1px solid var(--thumb-border); overflow: hidden; background: #fff;
 }
 .service-img img { width: 100%; height: 100%; object-fit: cover; }
-.tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 21px 0 0 -6px; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 21px 0 0; }
 .tags li {
   display: flex; align-items: center; height: 25px; padding: 0 8px;
   background: var(--tag-bg);
@@ -457,7 +457,7 @@ html[data-theme="dark"] .outcomes li { background: #2A3240; color: #D5DAE2; }
 #approach { margin-top: 12px; }
 .hero-title { text-wrap: balance; }
 .nw { white-space: nowrap; }
-@media (min-width: 981px) { .hero-title { margin-right: -110px; } }  /* room for "Build the right AI product first," on one line in IBM Plex Serif */
+@media (min-width: 981px) { .hero-title { margin-right: -110px; } }  /* a little extra measure for the hero headline */
 
 /* ---- Collapsible content sections (Leadership, Writing, Approach: closed by default) ---- */
 .sec-toggle { display: inline-flex; align-items: center; gap: 12px; margin: 28px 0 0 17px; padding: 6px 0; background: none; border: 0; cursor: pointer; font: 600 12px/1 var(--mono, "Geist Mono", monospace); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-primary); }
