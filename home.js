@@ -26,7 +26,7 @@
     if (location.hash === '#' + id) openSec();
   });
 
-  // ---- Case study eras (Recent AI advisory first) ----
+  // ---- Case study eras (Enterprise first) ----
   var eraTabs = Array.prototype.slice.call(document.querySelectorAll('[data-era]'));
   function showEra(btn, focus) {
     eraTabs.forEach(function (t) {
