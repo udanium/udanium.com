@@ -83,11 +83,11 @@
   if (lb) {
     wire(lb);
     var plays = [
-      { t: '4E Strategies: Evolve · Enhance · Expand · Envision', a: 'Play 1 slide: Are we evolving existing functionality, enhancing what is there now, expanding for a new market, or envisioning a new product?' },
-      { t: 'FADE: Facts · Assumptions · Dependencies · Expectations', a: 'Play 2 slide: questions for what we know, assumptions to validate, dependencies to account for, and stakeholder expectations for success.' },
+      { t: '4E Strategies: Evolve · Enhance · Expand · Envision', a: 'Play 1 slide: Are we evolving existing functionality, enhancing what is there now, expanding for a new market or envisioning a new product?' },
+      { t: 'FADE: Facts · Assumptions · Dependencies · Expectations', a: 'Play 2 slide: questions for what we know, assumptions to validate, dependencies to account for and stakeholder expectations for success.' },
       { t: 'Humanize: dramatize the situation', a: 'Play 3 slide: a cast-of-characters map of actors, scenes and artifacts for process discovery.' },
       { t: 'Model the system relationships', a: 'Play 4 slide: an object model linking role, primary objects, actions and outputs within contexts, configurations and permissions.' },
-      { t: 'Learn more, faster: spin up your learning velocity', a: 'Play 5 slide: two linked loops, Cadence for short-term feedback and Tapestry for long-term strategic insights.' }
+      { t: 'Learn more, faster: build in customer feedback loops', a: 'Play 5 slide: two linked loops, Cadence for short-term feedback and Tapestry for long-term strategic insights.' }
     ];
     var img = lb.querySelector('img'), count = lb.querySelector('.lb-count'), title = lb.querySelector('.lb-title');
     var current = 0;
