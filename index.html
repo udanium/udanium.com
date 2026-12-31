@@ -6,7 +6,7 @@
 <title>Uday Gajendar — Product &amp; UX Design Leader</title>
 <meta name="description" content="Uday Gajendar helps founders and product leaders make complex products clear, coherent and worth adopting, across enterprise platforms, fintech, climate and AI.">
 <meta property="og:title" content="Uday Gajendar — Product &amp; UX Design Leader">
-<meta property="og:description" content="Make complex products clear, coherent and worth adopting.">
+<meta property="og:description" content="Designing clarity for real impact.">
 <link rel="icon" href="assets/home/personal-brand-mark.svg" type="image/svg+xml">
 <script>try{if(localStorage.getItem('ug-theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
 <link rel="stylesheet" href="theme.css">
@@ -43,22 +43,24 @@
   <section class="hero container" aria-labelledby="hero-title">
     <div class="hero-main">
       <p class="t-eyebrow">PRODUCT &amp; UX DESIGN LEADER · DESIGN STRATEGY · SYSTEMS THINKING</p>
-      <h1 id="hero-title" class="t-h-hero hero-title">Make complex products <span class="em-medium">clear, coherent and worth adopting</span>.</h1>
-      <p class="t-lead hero-lead">From enterprise platforms and fintech to climate and AI, I help founders and product leaders untangle complexity, align teams on the right bets and ship products customers adopt…and trust. Hands-on strategy and craft, and most importantly, <span class="em-care">respect</span>.</p>
+      <h1 id="hero-title" class="t-h-hero hero-title">Designing clarity for <span class="em-medium">real impact</span>.</h1>
+      <p class="t-lead hero-lead">I help founders and product leaders align on the right bets and ship products customers adopt…and trust. Hands-on strategy, craft and <span class="em-care">respect</span>.</p>
       <ul class="proof-strip" aria-label="Results">
         <li><strong>$1.1M+</strong><span>ARR generated</span></li>
         <li><strong>+32%</strong><span>device sales YoY</span></li>
         <li><strong>$2M</strong><span>renewals secured</span></li>
-        <li><strong>+37%</strong><span>task efficiency</span></li>
-        <li><strong>+42%</strong><span>feature adoption</span></li>
-        <li><strong>+40%</strong><span>dev community usage</span></li>
+        <li hidden><strong>+37%</strong><span>task efficiency</span></li>
+        <li hidden><strong>+42%</strong><span>feature adoption</span></li>
+        <li hidden><strong>+40%</strong><span>developer community growth</span></li>
       </ul>
-      <a class="btn-block hero-cta" href="https://calendly.com/udanium/catch-up-with-uday" target="_blank" rel="noopener">Book a free 30-min call →</a>
+      <script>/* Show 3 of the 6 results, rotating to the next set on each page load */
+      (function(){var l=[].slice.call(document.querySelectorAll('.proof-strip li')),n=l.length,i;try{i=(parseInt(localStorage.getItem('ug-stats')||'-1',10)+1)%n;localStorage.setItem('ug-stats',i)}catch(e){i=Math.floor(Math.random()*n)}l.forEach(function(li,k){li.hidden=((k-i+n)%n)>2})})();</script>
+      <a class="btn-block hero-cta" href="https://calendly.com/udanium/catch-up-with-uday" target="_blank" rel="noopener">Discuss your challenge →</a>
       <hr class="hero-rule">
       <p class="t-eyebrow hero-utility">INDEPENDENT PRACTICE  •  SF BAY AREA • <a class="link-utility" href="https://www.linkedin.com/in/udanium" target="_blank" rel="noopener">LinkedIn Profile</a> • <a class="link-utility" href="https://drive.google.com/file/d/1Z9D17Aj9NhQFnaWalbJPyb5KJRkQOV7r/view?usp=drive_link" target="_blank" rel="noopener">Résumé (PDF)</a></p>
     </div>
     <div class="hero-side">
-      <p class="t-eyebrow">DIVERSE VERSATILE EXPERIENCE IN TECH</p>
+      <p class="t-eyebrow">WHERE I’VE DONE THE WORK</p>
       <div class="logo-wall">
         <img src="assets/home/company-logo-collage.png" width="1276" height="706" alt="Companies Uday has worked with: Citrix, Adobe, frog design, CloudPhysics, Facebook, Netflix, Microsoft, Oracle, PayPal, Cisco, Instart, Automation Anywhere, Aurora">
       </div>
@@ -66,93 +68,68 @@
     </div>
   </section>
 
-  <!-- ============ CASE STUDIES ============ -->
-  <section class="cases container" id="work" data-spy="work" aria-labelledby="cases-title">
-    <div class="cases-panel" data-open="true">
-      <div class="cases-toggle-wrap">
-        <span class="toggle-indicator" aria-hidden="true"><svg viewBox="0 0 22 22"><path class="h" d="M0 11h22"/><path class="v" d="M11 0v22"/></svg></span>
-        <button class="btn-block cases-toggle" type="button" aria-expanded="true" aria-controls="cases-body">CASE STUDIES</button>
+  <!-- ============ SELECTED WORK (image grid) ============ -->
+  <section class="work container" id="work" data-spy="work" aria-labelledby="work-title">
+    <div class="work-head">
+      <div>
+        <p class="t-eyebrow-u">Selected work</p>
+        <h2 id="work-title" class="t-h-hero sec-title">Different challenges. <span class="em-orange">Measurable</span> outcomes.</h2>
       </div>
-      <p class="t-eyebrow-u">Selected work</p>
-      <h2 id="cases-title" class="t-h-hero cases-title">Different challenges. <span class="em-orange">Measurable</span> outcomes.</h2>
-
-      <div class="cases-body" id="cases-body">
-        <div class="cases-inner">
-          <div class="eras-bar"><div class="eras" role="tablist" aria-label="Case study sets"><button role="tab" id="tab-ent" aria-selected="true" aria-controls="era-ent" data-era="ent" class="ent">Enterprise transformation</button><button role="tab" id="tab-ai" aria-selected="false" aria-controls="era-ai" data-era="ai" tabindex="-1">AI products · 2025–now</button></div><a class="link-compact" href="work/index.html">All case studies →</a></div><div class="era" id="era-ai" role="tabpanel" aria-labelledby="tab-ai" hidden><div class="era-head"><p class="era-promise">Create value. <span>Accelerate maturity.</span> <em>Mitigate risk.</em></p><p class="t-intro era-intro">Helping early-stage teams build AI products people can understand, question and trust.</p></div><article class="ai-row-card"><div class="ai-id"><p class="ai-num">01</p><p class="ai-who">Yip<span>Early-stage AI startup</span></p></div><div class="ai-main"><h3><a href="work/yip.html">Making AI personalization <i>credible</i></a></h3><p class="ai-q">“How should an AI decide, and explain why?”</p><ul class="tags"><li>AI systems thinking</li><li>Product strategy</li><li>Founder advisory</li></ul></div><div class="ai-side"><p class="ai-label">Impact</p><ul class="outcomes"><li>Mitigate risk</li><li>Create value</li></ul><p>Steered AI personalization away from speculative profiling toward observed intent, giving founders explainable, defensible decisions and a clearer path to pilot readiness and investor storytelling.</p><a class="link-editorial" href="work/yip.html">Read the story →</a></div></article><article class="ai-row-card"><div class="ai-id"><p class="ai-num">02</p><p class="ai-who">Allowability<span>AI-native enterprise platform</span></p></div><div class="ai-main"><h3><a href="work/allowability.html">From spreadsheets to <i>decision intelligence</i></a></h3><p class="ai-q">“What do people need to understand, question and decide?”</p><ul class="tags"><li>Interaction architecture</li><li>Human–AI collaboration</li><li>Strategic framing</li></ul></div><div class="ai-side"><p class="ai-label">Impact</p><ul class="outcomes"><li>Create value</li><li>Mitigate risk</li></ul><p>Elevated a reporting tool into a decision-intelligence product vision, surfacing critical interaction questions before the team committed engineering effort.</p><a class="link-editorial" href="work/allowability.html">Read the story →</a></div></article><article class="ai-row-card"><div class="ai-id"><p class="ai-num">03</p><p class="ai-who">Redacted client (NDA)<span>AI-enabled project workspace</span></p></div><div class="ai-main"><h3><a href="work/ai-project-workspace.html">Making the invisible decisions <i>visible</i></a></h3><p class="ai-q">“What makes AI-generated information trustworthy?”</p><ul class="tags"><li>AI/UX advisory</li><li>Interaction design</li><li>Facilitation</li></ul></div><div class="ai-side"><p class="ai-label">Impact</p><ul class="outcomes"><li>Mitigate risk</li><li>Accelerate maturity</li></ul><p>Replaced another round of UI tweaks with a shared framework for trust, memory and human review, so the team could weigh product direction before building.</p><a class="link-editorial" href="work/ai-project-workspace.html">Read the story →</a></div></article><p class="era-more">More AI work, including design evaluation and an AI-first concept, is in the <a class="link-editorial" href="#capabilities">Capability Matrix ↓</a></p></div><div class="era" id="era-ent" role="tabpanel" aria-labelledby="tab-ent"><div class="cases-intro">
-            <p class="t-intro">Find the outcome you need, then see where I’ve delivered it.</p>
-            
-          </div>
-
-          <div class="case-row">
-            <div class="challenge">
-              <p class="challenge-num"><b>01</b> / GROW REVENUE</p>
-              <h3 class="challenge-h"><svg class="challenge-arrow" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 9h13M10 4l5 5-5 5"/></svg>Turn a struggling product around</h3>
-              <p class="t-body">Redesigns that drove $1.1M+ ARR and faster, more consistent delivery.</p>
-            </div>
-            <a class="case-card" href="work/aurora-prism.html">
-              <span class="case-link"><img src="assets/home/folio-icon.svg" width="20" height="14" alt=""><span>Aurora Solar Prism: $1.1M+ ARR</span></span>
-              <span class="case-thumb"><img src="assets/home/aurora-solar-project-thumbnail.png" width="714" height="336" alt="Aurora Solar Sales Mode customization screen" loading="lazy"></span>
-            </a>
-            <a class="case-card" href="work/design-systems.html">
-              <span class="case-link"><img src="assets/home/folio-icon.svg" width="20" height="14" alt=""><span>Design Systems &amp; DesignOps</span></span>
-              <span class="case-thumb"><img src="assets/home/instart-project-thumbnail.png" width="716" height="336" alt="Instart service details dashboard" loading="lazy"></span>
-            </a>
-          </div>
-
-          <div class="case-row">
-            <div class="challenge">
-              <p class="challenge-num"><b>02</b> / WIN ADOPTION</p>
-              <h3 class="challenge-h"><svg class="challenge-arrow" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 9h13M10 4l5 5-5 5"/></svg>Make complex products easy to buy and use</h3>
-              <p class="t-body">Hands-on craft behind +32% device sales and $2M in renewals.</p>
-            </div>
-            <a class="case-card" href="work/paypal-here.html">
-              <span class="case-link"><img src="assets/home/folio-icon.svg" width="20" height="14" alt=""><span>PayPal Here: +32% device sales YoY</span></span>
-              <span class="case-thumb"><img src="assets/home/paypal-project-thumbnail.png" width="720" height="336" alt="PayPal Here card reader connection screens" loading="lazy"></span>
-            </a>
-            <a class="case-card" href="work/bot-migration.html">
-              <span class="case-link"><img src="assets/home/folio-icon.svg" width="20" height="14" alt=""><span>Bot Migration: $2M renewals / contracts</span></span>
-              <span class="case-thumb"><img src="assets/home/botmigration-project-thumbnail.png" width="720" height="336" alt="Bot migration service journey map" loading="lazy"></span>
-            </a>
-          </div>
-
-          <div class="case-row">
-            <div class="challenge">
-              <p class="challenge-num"><b>03</b> / OPEN NEW BETS</p>
-              <h3 class="challenge-h"><svg class="challenge-arrow" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 9h13M10 4l5 5-5 5"/></svg>Prove new ideas before you build them</h3>
-              <p class="t-body">AI assistants and prototypes that lifted licenses 30% and de-risked MVPs.</p>
-            </div>
-            <a class="case-card" href="work/devx-assistant.html">
-              <span class="case-link"><img src="assets/home/folio-icon.svg" width="20" height="14" alt=""><span>DevX Assistant: +30% licenses</span></span>
-              <span class="case-thumb"><img src="assets/home/devx-project-thumbnail.png" width="718" height="336" alt="A360 Assistant how-to, forum and cases panels" loading="lazy"></span>
-            </a>
-            <a class="case-card" href="work/a360-search.html">
-              <span class="case-link"><img src="assets/home/folio-icon.svg" width="20" height="14" alt=""><span class="ink">A360 Search MVP prototype</span></span>
-              <span class="case-thumb"><img src="assets/home/A360-Search-project-thumbnail.png" width="718" height="336" alt="A360 search prototype on the home screen" loading="lazy"></span>
-            </a>
-          </div>
-        </div></div>
+      <div class="work-filters" role="group" aria-label="Filter the work">
+        <button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="ent" aria-pressed="false">Enterprise</button><button type="button" data-filter="ai" aria-pressed="false">AI products</button>
       </div>
     </div>
-  </section>
-
-  <!-- ============ FEATURED ============ -->
-  <section class="featured container" data-spy="work" aria-labelledby="featured-title">
-    <a class="featured-image" href="work/aurora-prism.html" tabindex="-1" aria-hidden="true">
-      <img src="assets/home/featured-tablet-photo.png" width="1084" height="682" alt="" loading="lazy">
-    </a>
-    <div class="featured-copy">
-      <p class="featured-label"><span class="f-strong">FEATURED:</span><b> AURORA SOLAR</b> / PRODUCT REDESIGN</p>
-      <h2 id="featured-title" class="featured-title"><a href="work/aurora-prism.html">Reimagining the solar sales <br>conversation</a></h2>
-      <p class="t-body featured-dek">Turned a struggling flagship into a $1.1M+ ARR product, lifting adoption from under 25% to 55%+ with 75% retention, by connecting customer insight, executive alignment and delivery.</p>
-      <dl class="metrics">
-        <div><dt>ARR generated</dt><dd>$1.1M+</dd></div>
-        <div><dt>Adoption</dt><dd>55%+</dd></div>
-        <div><dt>Retention</dt><dd>75%</dd></div>
-      </dl>
-      <p class="t-body featured-tags">Design leadership • Product strategy • Change management</p>
-      <a class="link-editorial" href="work/aurora-prism.html">Read case study →</a>
-    </div>
-    <img class="burst" src="assets/home/violet-radial-burst.svg" width="285" height="304" alt="" aria-hidden="true">
+    <ul class="work-grid">
+      <li class="work-tile is-feature" data-cat="ent"><a href="work/aurora-prism.html">
+        <span class="work-shot"><span class="work-frame"><img src="assets/home/work/aurora-prism.webp" alt="Aurora Solar sales app on a tablet, showing an energy usage chart" loading="eager"></span></span>
+        <span class="work-meta"><span class="work-co">Aurora Solar · Prism</span><span class="work-h">Reimagining the solar sales conversation</span><span class="work-metric">$1.1M+ ARR · 55%+ adoption</span></span>
+      </a></li>
+      <li class="work-tile" data-cat="ent"><a href="work/paypal-here.html">
+        <span class="work-shot"><span class="work-frame"><img src="assets/home/work/paypal-here.webp" alt="PayPal Here card readers: chip and swipe, chip and tap models" loading="lazy"></span></span>
+        <span class="work-meta"><span class="work-co">PayPal Here</span><span class="work-h">Designing confidence into mobile payments</span><span class="work-metric">+32% device sales YoY</span></span>
+      </a></li>
+      <li class="work-tile" data-cat="ent"><a href="work/bot-migration.html">
+        <span class="work-shot"><span class="work-frame"><img src="assets/home/work/bot-migration.webp" alt="Migration assistant panels guiding a customer through bot migration" loading="lazy"></span></span>
+        <span class="work-meta"><span class="work-co">Automation Anywhere</span><span class="work-h">Simplifying enterprise bot migration</span><span class="work-metric">~$2M renewals saved</span></span>
+      </a></li>
+      <li class="work-tile" data-cat="ent"><a href="work/devx-assistant.html">
+        <span class="work-shot"><span class="work-frame"><img src="assets/home/work/devx-assistant.webp" alt="A360 Assistant panels for how-to articles, forum threads and support cases" loading="lazy"></span></span>
+        <span class="work-meta"><span class="work-co">Automation Anywhere</span><span class="work-h">Helping citizen developers get started</span><span class="work-metric">+30% licenses</span></span>
+      </a></li>
+      <li class="work-tile" data-cat="ent"><a href="work/a360-home.html">
+        <span class="work-shot"><span class="work-frame"><img src="assets/home/work/a360-home.webp" alt="A360 home page with metrics, recent automations and items needing attention" loading="lazy"></span></span>
+        <span class="work-meta"><span class="work-co">Automation Anywhere</span><span class="work-h">From static dashboard to actionable workspace</span><span class="work-metric">−25% support tickets</span></span>
+      </a></li>
+      <li class="work-tile" data-cat="ent"><a href="work/design-systems.html">
+        <span class="work-shot"><span class="work-frame"><img src="assets/home/work/design-systems.webp" alt="Instart service details dashboard built on the design system" loading="lazy"></span></span>
+        <span class="work-meta"><span class="work-co">Instart · Aurora Solar</span><span class="work-h">Design systems that scale</span><span class="work-metric">+42% engineering velocity</span></span>
+      </a></li>
+      <li class="work-tile" data-cat="ent"><a href="work/a360-search.html">
+        <span class="work-shot"><span class="work-frame"><img src="assets/home/work/a360-search.webp" alt="Unified search results opened from the A360 home page" loading="lazy"></span></span>
+        <span class="work-meta"><span class="work-co">Automation Anywhere</span><span class="work-h">Reimagining enterprise search</span><span class="work-metric">Prototype in 2 weeks</span></span>
+      </a></li>
+      <li class="work-tile" data-cat="ai"><a href="work/allowability.html">
+        <span class="work-shot"><span class="work-frame"><img src="assets/home/work/allowability.webp" alt="Allowability portfolio workspace with scenario builder and explanations panel" loading="lazy"></span></span>
+        <span class="work-meta"><span class="work-co">Allowability</span><span class="work-h">From spreadsheets to decision intelligence</span><span class="work-metric">Northstar product vision</span></span>
+      </a></li>
+      <li class="work-tile" data-cat="ai"><a href="work/yip.html">
+        <span class="work-shot"><span class="work-frame"><img src="assets/home/work/yip.webp" alt="Diagram of interconnected layers: delegation, legibility, operability, observability, continuity, learning" loading="lazy"></span></span>
+        <span class="work-meta"><span class="work-co">Yip</span><span class="work-h">Making AI personalization credible</span><span class="work-metric">Founder advisory</span></span>
+      </a></li>
+      <li class="work-tile" data-cat="ai"><a href="work/ai-project-workspace.html">
+        <span class="work-shot"><span class="work-frame"><img src="assets/home/work/ai-project-workspace.webp" alt="AI project workspace hub with templates and project actions" loading="lazy"></span></span>
+        <span class="work-meta"><span class="work-co">Redacted client (NDA)</span><span class="work-h">Making the invisible decisions visible</span><span class="work-metric">AI trust framework</span></span>
+      </a></li>
+      <li class="work-tile" data-cat="ai"><a href="work/ai-design-evaluation.html">
+        <span class="work-shot"><span class="work-frame"><img src="assets/home/work/ai-design-evaluation.webp" alt="AI design evaluation home with project types and recent projects" loading="lazy"></span></span>
+        <span class="work-meta"><span class="work-co">Redacted client (NDA)</span><span class="work-h">Design maturity for an emerging AI product</span><span class="work-metric">UX audit + northstar</span></span>
+      </a></li>
+      <li class="work-tile" data-cat="ai"><a href="work/calendly-concept.html">
+        <span class="work-shot"><span class="work-frame"><img src="assets/home/work/calendly-concept.webp" alt="Calendly concept: a meetings list with an AI prep card for the next call" loading="lazy"></span></span>
+        <span class="work-meta"><span class="work-co">Calendly (concept)</span><span class="work-h">An AI-first take on scheduling</span><span class="work-metric">Concept exercise</span></span>
+      </a></li>
+    </ul>
+    <p class="work-more"><a class="link-editorial" href="work/index.html">All case studies →</a><a class="link-editorial" href="#capabilities">Every project by strength ↓</a></p>
   </section>
 
   <!-- ============ CAPABILITY MATRIX ============ -->
@@ -179,7 +156,6 @@
         <p class="t-eyebrow-u">ways to work together</p>
         <h2 id="ways-title" class="t-h-hero sec-title">Ways to accelerate <span class="em-italic">&amp; de-risk.</span></h2>
       </div>
-      <p class="t-body sec-aside">For founders and product leaders who need a hard problem solved, not a process to follow.</p>
     </div>
     <button class="sec-toggle" type="button" aria-expanded="false" aria-controls="leadership-body"><span class="toggle-indicator" aria-hidden="true"><svg viewBox="0 0 22 22"><path class="h" d="M0 11h22"/><path class="v" d="M11 0v22"/></svg></span><span class="sec-toggle-label"><span class="when-closed">Show the ways</span><span class="when-open">Hide the ways</span></span></button>
     <div class="collapse-body" id="leadership-body" inert>
@@ -187,28 +163,25 @@
 
     <div class="services">
       <article class="service lift">
-        <p class="service-eyebrow">01 / <b>STRATEGY SPRINT</b></p>
+        <p class="service-eyebrow">01 / <b>STRATEGY SPRINT</b> · ~2 WEEKS</p>
         <svg class="service-arrow" viewBox="0 0 23 23" aria-hidden="true"><path d="M1.5 21.5 21 2M9 2h12v12"/></svg>
         <h3 class="service-h">One clear direction</h3>
-        <p class="t-body service-desc">In about two weeks: the real problem named, tradeoffs on the table and one direction the team builds toward.</p>
         <span class="service-img zoom"><img src="assets/home/stratframing-service-card.png" width="664" height="418" alt="Workshop sticky notes and whiteboard sketches" loading="lazy"></span>
         <ul class="tags"><li>PRE-MORTEMS</li><li>MVP FRAMING</li><li>FACILITATION</li></ul>
         <button class="stretch" type="button" data-modal="svc-strategic"><span class="sr-only">More about the strategy sprint</span></button>
       </article>
       <article class="service lift">
-        <p class="service-eyebrow">02 / <b>PRODUCT DIRECTION</b></p>
+        <p class="service-eyebrow">02 / <b>PRODUCT DIRECTION</b> · 4–6 DAYS</p>
         <svg class="service-arrow" viewBox="0 0 23 23" aria-hidden="true"><path d="M1.5 21.5 21 2M9 2h12v12"/></svg>
         <h3 class="service-h">Tested, then built</h3>
-        <p class="t-body service-desc">In 4–6 days: customer-validated prototypes and a clear experience model your engineers can ship from.</p>
         <span class="service-img zoom"><img src="assets/home/productexp-service-card.png" width="664" height="420" alt="Product interface concept for a router configuration" loading="lazy"></span>
         <ul class="tags"><li>SYSTEM MODELS</li><li>RAPID PROTOTYPES</li><li>DESIGN CRAFT</li></ul>
         <button class="stretch" type="button" data-modal="svc-product"><span class="sr-only">More about product direction</span></button>
       </article>
       <article class="service lift">
-        <p class="service-eyebrow">03 / <b>FRACTIONAL LEADERSHIP</b></p>
+        <p class="service-eyebrow">03 / <b>FRACTIONAL LEADERSHIP</b> · ONGOING</p>
         <svg class="service-arrow" viewBox="0 0 23 23" aria-hidden="true"><path d="M1.5 21.5 21 2M9 2h12v12"/></svg>
         <h3 class="service-h">Design leadership, on demand</h3>
-        <p class="t-body service-desc">Ongoing: clear owners, faster delivery and higher quality as your team scales.</p>
         <span class="service-img zoom"><img src="assets/home/fractional-service-card.png" width="662" height="420" alt="Overlapping circles diagram of strategy, culture, innovation and craft" loading="lazy"></span>
         <ul class="tags"><li>TEAM RITUALS</li><li>AI/UX OPS</li><li>COACHING</li></ul>
         <button class="stretch" type="button" data-modal="svc-fractional"><span class="sr-only">More about fractional leadership</span></button>
@@ -225,9 +198,8 @@
       <div>
         <p class="t-eyebrow-u">ENTERPRISE SENSEMAKING PLAYBOOK</p>
         <h2 id="approach-title" class="t-h-hero sec-title">Move teams to the best decision, <span class="em-italic">fast</span><span class="teal">.</span></h2>
-        <p class="t-eyebrow-u playbook-sub">AN ADAPTABLE PRACTICE, NOT A PRESCRIBED WORKFLOW</p>
       </div>
-      <p class="t-body sec-aside">Five plays I use to cut through ambiguity and get to a decision in days, not quarters. Get the full <strong>Enterprise Sensemaking Playbook</strong> below.</p>
+      <p class="t-body sec-aside">Five plays to get from ambiguity to a decision in days.</p>
     </div>
     <button class="sec-toggle" type="button" aria-expanded="false" aria-controls="approach-body"><span class="toggle-indicator" aria-hidden="true"><svg viewBox="0 0 22 22"><path class="h" d="M0 11h22"/><path class="v" d="M11 0v22"/></svg></span><span class="sec-toggle-label"><span class="when-closed">Show the playbook</span><span class="when-open">Hide the playbook</span></span></button>
     <div class="collapse-body" id="approach-body" inert>
@@ -279,7 +251,6 @@
         <h2 id="writing-title" class="t-h-hero sec-title">Ideas to <span class="em-italic">move the field forward.</span></h2>
       </div>
       <div class="sec-aside">
-        <p class="t-body">Essays on design, leadership and the AI era, from Ghost in the Pixel.</p>
         <a class="link-publication" href="https://udanium.substack.com/" target="_blank" rel="noopener">Read more on Ghost in the Pixel ↗</a>
       </div>
     </div>
@@ -314,15 +285,11 @@
       <div>
         <p class="t-eyebrow-u">LET’S MOVE FORWARD</p>
         <h2 id="closing-title" class="t-h-hero sec-title">Let’s solve your <span class="em-italic">hardest product problem.</span></h2>
-        <div class="closing-note">
-          <p>A strategy sprint, product direction or fractional leadership: the goal is the same, shipping something that matters to your customers and your business.</p>
-          <p class="strong">And always done collaboratively, with trust and respect.</p>
-        </div>
       </div>
       <div class="closing-side">
-        <p class="closing-statement">Tell me what you’re trying to build. In one call, I’ll help you find the highest-leverage next move.</p>
+        <p class="closing-statement">Tell me what you’re building. In one call, we’ll find your highest-leverage next move.</p>
         <div class="closing-links">
-          <a class="btn-block closing-cta" href="https://calendly.com/udanium/catch-up-with-uday" target="_blank" rel="noopener">Book a free 30-min call →</a>
+          <a class="btn-block closing-cta" href="https://calendly.com/udanium/catch-up-with-uday" target="_blank" rel="noopener">Discuss your challenge →</a>
           <a class="link-editorial" href="https://www.linkedin.com/in/udanium" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
           <a class="link-editorial" href="mailto:udanium@gmail.com">Email udanium@gmail.com →</a>
         </div>
@@ -339,7 +306,7 @@
     </div>
     <p class="footer-copy">© 2026 UDAY GAJENDAR</p>
   </div>
-  <p class="footer-watermark">Make complex products clear, coherent and worth adopting.</p>
+  <p class="footer-watermark">Designing clarity for real impact.</p>
 </footer>
 
 

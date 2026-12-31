@@ -112,8 +112,21 @@
 
 /* "More AI work" link opens the Capability Matrix before scrolling to it */
 (function () {
-  var link = document.querySelector('.era-more a[href="#capabilities"]');
+  var link = document.querySelector('a[href="#capabilities"]');
   var btn = document.querySelector('.capability-btn');
   if (!link || !btn) return;
   link.addEventListener('click', function () { if (btn.getAttribute('aria-expanded') !== 'true') btn.click(); });
+})();
+
+/* Selected work: filter tiles by Enterprise / AI products */
+(function () {
+  var btns = Array.prototype.slice.call(document.querySelectorAll('.work-filters button'));
+  var tiles = Array.prototype.slice.call(document.querySelectorAll('.work-tile'));
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = b.getAttribute('data-filter');
+      btns.forEach(function (o) { o.setAttribute('aria-pressed', o === b ? 'true' : 'false'); });
+      tiles.forEach(function (t) { t.hidden = !(f === 'all' || t.getAttribute('data-cat') === f); });
+    });
+  });
 })();

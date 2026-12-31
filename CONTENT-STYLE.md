@@ -11,7 +11,7 @@ Last updated: December 20, 2026
 | Element | Copy |
 | --- | --- |
 | Identity line | Product & UX Design Leader |
-| Headline | Make complex products clear, coherent and worth adopting. |
+| Headline | Designing clarity for real impact. |
 | Who it's for | Founders and product leaders |
 | Domains | Enterprise platforms, fintech, climate and AI |
 | Coaching brand phrase | UX resilience: the judgment, influence and sense of purpose that hold up when anyone can generate a screen |
@@ -58,7 +58,7 @@ Work · Services · Coaching · Playbook · Writing · About
 | Action | Label |
 | --- | --- |
 | Primary booking (header) | Book a call → |
-| Primary booking (body) | Book a free 30-min call → |
+| Primary booking (body) | Discuss your challenge → |
 | Coaching booking | Book a free 30-min intro call → |
 | Coaching package card | Book now → (always with the note "Starts with a free 30-min intro call. Nothing is charged when you book.") |
 | Email about a specific offer | Email me about this → |
@@ -97,7 +97,7 @@ Never write a button that implies a paid booking when it opens the free intro ca
 
 | Glyph | Meaning | Example |
 | --- | --- | --- |
-| → | A page on this site, or an action (booking, email) | Read the story →, Book a free 30-min call → |
+| → | A page on this site, or an action (booking, email) | Read the story →, Discuss your challenge → |
 | ↗ | Another site, opens in a new tab | Connect on LinkedIn ↗, Read more on Ghost in the Pixel ↗ |
 | ↓ | Jumps further down the same page | See packages ↓ |
 
